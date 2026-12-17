@@ -31,12 +31,12 @@ To ensure that the community stays informed of cutting-edge developments, our re
 Whether you're a researcher exploring long-range dependencies, a developer building efficient sequence models, or simply an enthusiast in machine learning, this collection serves as a centralized hub for everything related to S4, Mamba, and the broader family of state space models, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 16, 2026 at 11:11:31 AM UTC
+December 17, 2026 at 04:52:50 AM UTC
 
 
 ## Theorem
 
-## Papers (66)
+## Papers (67)
 - [From S4 to Mamba: A Comprehensive Survey on Structured State Space Models](https://arxiv.org/abs/2503.18970)
 - [W4S4: WaLRUS Meets S4 for Long-Range Sequence Modeling](https://arxiv.org/abs/2506.07920)
 - [Technologies on Effectiveness and Efficiency: A Survey of State Spaces Models](https://arxiv.org/abs/2503.11224)
@@ -103,6 +103,7 @@ December 16, 2026 at 11:11:31 AM UTC
 - [A Structured State Space Sequence Model for Multi-Class Classification of Malware](https://arxiv.org/abs/2610.01893)
 - [MercerFlow: Flow Matching in a Kernel-Induced Latent Space for Probabilistic Forecasting](https://arxiv.org/abs/2610.06039)
 - [DiffSSMEye: Conditional High-Frequency Eye Movement Synthesis with Structured State-Space Diffusion](https://arxiv.org/abs/2611.17013)
+- [ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations](https://arxiv.org/abs/2612.25692)
 
 
 ## Library
